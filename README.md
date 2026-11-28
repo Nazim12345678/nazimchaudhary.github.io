@@ -3,7 +3,7 @@
 Professional portfolio showcasing enterprise data architecture and analytics projects.
 
 ## Live Site
-Visit: https://nazimchaudhary.github.io (once deployed)
+Visit: https://nazim12345678.github.io/nazimchaudhary.github.io/
 
 ## Technologies
 - HTML5
