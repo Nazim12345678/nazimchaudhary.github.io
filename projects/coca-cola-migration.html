@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coca-Cola Freestyle – AWS to Microsoft Fabric Migration | Muhammad Nazim</title>
+<meta name="description" content="Migration of the Coca-Cola Freestyle data platform and Alteryx workflows from AWS to Microsoft Fabric on a metadata-driven framework.">
+<meta property="og:title" content="Coca-Cola Freestyle – AWS to Microsoft Fabric Migration | Muhammad Nazim">
+<meta property="og:description" content="Migration of the Coca-Cola Freestyle data platform and Alteryx workflows from AWS to Microsoft Fabric on a metadata-driven framework.">
+<meta name="theme-color" content="#050d1c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body><div class="page"><canvas id="bg3d" aria-hidden="true"></canvas>
+<header class="nav"><div class="in">
+  <a class="logo" href="../index.html">Muhammad <span>Nazim</span></a>
+  <button class="burger" aria-label="Menu">☰</button>
+  <ul class="links"><li><a href="../index.html">Home</a></li><li><a href="../index.html#projects" class="active">Projects</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../about.html">About</a></li><li><a href="../index.html#ask">Ask AI</a></li><li><a href="../contact.html">Contact</a></li><li><a class="btn sm" href="https://www.linkedin.com/in/nazim-chaudhary" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+</div></header>
+<div class="container project-detail">
+<a href="../index.html#projects" class="back-link">Back to projects</a>
+
+<div class="project-header"><h1>AWS → Microsoft Fabric Platform Migration</h1>
+<div class="project-meta"><span><strong>Client:</strong> Coca-Cola North America (Freestyle)</span><span><strong>Partners:</strong> Thought Logic · Cognizant</span><span><strong>Role:</strong> Data Architect & Lead Engineer</span></div></div>
+<div class="section rv"><h2>Overview</h2>
+<p>Coca-Cola Freestyle's data platform and its Alteryx workflows ran on AWS. Working with Cognizant, I helped move the platform to Microsoft Fabric on a metadata-driven ControlDB framework, where every ingestion, transformation and delivery job is defined by configuration instead of hand-built pipelines.</p></div>
+<div class="section rv"><h2>Challenge</h2><ul>
+<li>A large estate of AWS pipelines and Alteryx workflows to re-platform without disrupting the business</li>
+<li>API, file and SQL sources with different load patterns</li>
+<li>Need for one repeatable pattern across Dev, UAT and Prod</li>
+<li>Secrets and connections managed securely per environment</li></ul></div>
+<div class="section rv"><h2>Solution</h2>
+<div class="flow"><span class="n">AWS sources & Alteryx</span><span class="a">→</span><span class="n">ControlDB config</span><span class="a">→</span><span class="n">Spark driver</span><span class="a">→</span><span class="n">Bronze · Silver · Gold</span><span class="a">→</span><span class="n">Data delivery</span></div>
+<h3>Metadata-driven ControlDB framework</h3><ul>
+<li>One master pipeline and a Spark job driver; a trigger filter selects which executor runs</li>
+<li><strong>SQL framework:</strong> one SQL file produces one governed table, with source, code, metadata, dependency and schedule defined as configuration</li>
+<li><strong>Python bronze/API framework:</strong> configurable ingestion of vendor APIs and files into the Bronze lakehouse</li>
+<li><strong>Data delivery executor:</strong> configurable outbound delivery of curated data</li>
+<li>Dependencies run in sequence or in parallel groups; merge/upsert or full refresh per table</li></ul>
+<h3>Alteryx workflow remediation</h3><p>Alteryx workflows were analysed and rebuilt as framework entities (SQL and Python), so they run inside Fabric with the same orchestration, logging and monitoring as everything else.</p>
+<h3>Security & environments</h3><ul><li>Linked services with secrets in Azure Key Vault, per environment</li><li>Separate Dev, UAT and Prod workspaces with the same configuration model</li><li>Bronze, Silver and Gold lakehouses on OneLake</li></ul></div>
+<div class="section rv"><h2>Impact</h2><div class="kpis"><div><b>AWS → Fabric</b><span>Platform re-platformed</span></div><div><b>Config</b><span>New loads without new pipelines</span></div><div><b>3</b><span>Executors: SQL, API, delivery</span></div><div><b>3</b><span>Environments: Dev, UAT, Prod</span></div></div></div>
+<div class="section rv"><h2>Technologies</h2><ul class="tech-list"><li>AWS</li><li>Microsoft Fabric</li><li>OneLake</li><li>Spark Job Definitions</li><li>PySpark</li><li>Spark SQL</li><li>Fabric Pipelines</li><li>Azure Key Vault</li><li>Alteryx</li><li>Power BI</li></ul></div>
+</div>
+</div>
+<footer>
+  <p>© 2026 Muhammad Nazim · Data & AI Architect · Doha, Qatar</p>
+  <p style="margin-top:6px"><a href="mailto:nazimch77@gmail.com">nazimch77@gmail.com</a> · <a href="https://www.linkedin.com/in/nazim-chaudhary" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
