@@ -47,7 +47,7 @@ if(cv){
 }
 
 /* ---------- nav ---------- */
-const bg=document.querySelector('.burger');if(bg)bg.addEventListener('click',()=>document.querySelector('.links').classList.toggle('open'));
+const bg=document.querySelector('.burger'),lk=document.querySelector('.links');if(bg){bg.addEventListener('click',e=>{e.stopPropagation();lk.classList.toggle('open');});lk.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>lk.classList.remove('open')));document.addEventListener('click',e=>{if(!lk.contains(e.target))lk.classList.remove('open');});}
 
 /* ---------- ripple + press feel on all buttons ---------- */
 document.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn,.fbtn,.sugg button');if(!b)return;
